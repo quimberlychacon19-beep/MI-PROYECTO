@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Inicio</title>
+	<title>Mi primer proyecto</title>
 <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
@@ -18,7 +18,7 @@
 	</nav>
 
 	<main>
-		<h1>Hola mundo</h1>
+		<h1>Biemvenido a mi proyecto</h1>
 	</main>
 </body>
 </html>

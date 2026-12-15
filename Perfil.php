@@ -22,7 +22,7 @@
             <img class="profile-avatar" src="imagenes/paola.jpeg" alt="Foto de perfil de Paola García">
             <div class="profile-heading">
                 <p class="profile-eyebrow">Perfil de usuario</p>
-                <h1 class="profile-name">Paola García Amaro</h1>
+                <h1 class="profile-name">QUIMBERLY CHACON</h1>
                 <p class="profile-tagline">Miembro de Proyecto PQ</p>
             </div>
         </header>
@@ -30,7 +30,7 @@
         <div class="profile-sections">
             <section class="profile-section" aria-labelledby="bio-title">
                 <h2 id="bio-title">Sobre mí</h2>
-                <p>Hola, soy Paola. Este es mi espacio personal dentro de Proyecto PQ. Aquí puedo compartir un poco sobre mí y mis intereses.</p>
+                <p>Hola, soy Kim. Este es mi espacio personal dentro de Proyecto PQ. Aquí puedo compartir un poco sobre mí y mis intereses.</p>
             </section>
 
             <section class="profile-section" aria-labelledby="info-title">
@@ -38,7 +38,7 @@
                 <dl class="profile-details">
                     <div>
                         <dt>Nombre</dt>
-                        <dd>Paola García Amaro</dd>
+                        <dd>QUIMBERLY CHACON CUELLAR</dd>
                     </div>
                     <div>
                         <dt>Rol</dt>
