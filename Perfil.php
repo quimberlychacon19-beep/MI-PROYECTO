@@ -22,7 +22,7 @@
             <img class="profile-avatar" src="">
             <div class="profile-heading">imagenes/KIM JPG.jfif" alt="Mi fotografía" class="foto-perfil">
                 <p class="profile-eyebrow">Perfil de usuario</p>
-                <h1 class="profile-name">QUIMBERLY CHACON</h1>
+                <h1 class="profile-name">CHACON CUELLAR </h1>
                 <p class="profile-tagline">Miembro de Proyecto PQ</p>
             </div>
         </header>
@@ -55,6 +55,10 @@
                 <p>Hola, soy Kim. Este es mi espacio personal dentro de Proyecto PQ. Aquí puedo compartir un poco sobre mí y mis intereses.</p>
             </section>
         </div>
+        <section class="profile-section" aria-labelledby="bio-title">
+                <h2 id="bio-title">historia</h2>
+                <p>Hola, soy Kim. Este es mi espacio personal dentro de Proyecto PQ. Aquí puedo compartir un poco sobre mí y mis intereses.</p>
+            </section>
 	</main>
 </body>
 </html>
