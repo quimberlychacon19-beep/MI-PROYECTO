@@ -19,8 +19,8 @@
 
     <main class="profile-page">
         <header class="profile-header">
-            <img class="profile-avatar" src="imagenes/KIM.JPG" alt="Foto de perfil de QUIMBERLY CHACON">
-            <div class="profile-heading">
+            <img class="profile-avatar" src="">
+            <div class="profile-heading">imagenes/KIM JPG.jfif" alt="Mi fotografía" class="foto-perfil">
                 <p class="profile-eyebrow">Perfil de usuario</p>
                 <h1 class="profile-name">QUIMBERLY CHACON</h1>
                 <p class="profile-tagline">Miembro de Proyecto PQ</p>
