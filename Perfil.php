@@ -19,7 +19,7 @@
 
     <main class="profile-page">
         <header class="profile-header">
-            <img class="profile-avatar" src="imagenes/paola.jpeg" alt="Foto de perfil de Paola García">
+            <img class="profile-avatar" src="imagenes/KIM.JPG" alt="Foto de perfil de QUIMBERLY CHACON">
             <div class="profile-heading">
                 <p class="profile-eyebrow">Perfil de usuario</p>
                 <h1 class="profile-name">QUIMBERLY CHACON</h1>
