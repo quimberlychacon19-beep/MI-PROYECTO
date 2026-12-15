@@ -47,27 +47,12 @@
                     <div>
                         <dt>Proyecto</dt>
                         <dd><a href="index.php">Proyecto PQ</a></dd>
-                    </div>class="profile-sections">
-            <section class="profile-section" aria-labelledby="bio-title">
-                <h2 id="bio-title">historial</h2>
-                <p>Hola, soy Kim. Este es mi espacio personal dentro de Proyecto PQ. Aquí puedo compartir un poco sobre mí y mis intereses.</p>
-            </section>
-
-            <section class="profile-section" aria-labelledby="info-title">
-                <h2 id="info-title">Información del perfil</h2>
-                <dl class="profile-details">
-                    <div>
-                        <dt>Nombre</dt>
-                        <dd>QUIMBERLY CHACON CUELLAR</dd>
                     </div>
-                    <div>
-                        <dt>Rol</dt>
-                        <dd>Miembro</dd>
-                    </div>
-                    <div>
-                        <dt>Proyecto</dt>
-                        <dd><a href="index.php">Proyecto PQ</a></dd>
                 </dl>
+            </section>
+            <section class="profile-section" aria-labelledby="bio-title">
+                <h2 id="bio-title">historia</h2>
+                <p>Hola, soy Kim. Este es mi espacio personal dentro de Proyecto PQ. Aquí puedo compartir un poco sobre mí y mis intereses.</p>
             </section>
         </div>
 	</main>
